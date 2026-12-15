@@ -15,6 +15,7 @@
 
 #### research
 - [disconnected data distribution (DDD)](https://github.com/SJSU-CS-systems-group/DDD) — internet services for disconnected areas
+- [discussion intelligence toolkit](https://github.com/Break-Through-Tech/Market-Research-1B-discussion-intelligence-toolkit) — nlp for market research
 
 
 ### contact me at:
